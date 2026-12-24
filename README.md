@@ -4,7 +4,7 @@ A modern, elegant and responsive restaurant website designed to deliver a premiu
 
 ## Live Demo
 
-[Add your deployed website URL here]
+https://gamora-premium-restaurant.vercel.app
 
 ## Screenshots
 
