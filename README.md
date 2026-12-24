@@ -55,7 +55,7 @@ A modern, elegant and responsive restaurant website designed to deliver a premiu
 2. Navigate to the project folder:
 
    ```bash
-   cd gamora-restaurant
+   cd Gamora-Premium-Restaurant
    ```
 
 3. Install dependencies:
